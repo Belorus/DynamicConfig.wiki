@@ -1,6 +1,5 @@
-There are two tools coming.
-
  **YamlMerger**
+
  It merges two config files into one. For example one is for **production** second is for **QA**.
  
  common.yml:
